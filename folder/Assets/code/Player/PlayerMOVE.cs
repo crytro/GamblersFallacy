@@ -3,8 +3,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using Random = UnityEngine.Random;
 using System.Collections;
-using Unity.VisualScripting;
-using UnityEditor;
 
 public class PlayerMOVE : MonoBehaviour
 {

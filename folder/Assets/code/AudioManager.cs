@@ -37,6 +37,7 @@ public class AudioManager : MonoBehaviour
 
     private void Start()
     {
+    
         musicVolume = PlayerPrefs.GetFloat("BGMVolume", musicVolume);
         sfxVolume = PlayerPrefs.GetFloat("SFXVolume", sfxVolume);
     }

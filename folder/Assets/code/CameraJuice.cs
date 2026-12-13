@@ -47,8 +47,8 @@ public class CameraJuice : MonoBehaviour
         cineCam.Lens = lens;
 
         float overdriveT = (GameManager.Instance.play && GameManager.Instance.cranks >= 8f)
-    ? Mathf.Clamp01((GameManager.Instance.cranks - 8f) / 3f) // 0.0 at Crank 8 -> 1.0 at Crank 11
-    : 0f;
+        ? Mathf.Clamp01((GameManager.Instance.cranks - 8f) / 3f) 
+        : 0f;
 
         if (chromAb != null)
         {
@@ -66,9 +66,11 @@ public class CameraJuice : MonoBehaviour
             LensSettings lens = cineCam.Lens;
             lens.OrthographicSize = baseOrthoSize;
             cineCam.Lens = lens;
-            chromAb.intensity.value = 0f;
-            vignette.intensity.value = 0.25f;
+
         }
+        chromAb.intensity.value = 0f;
+        vignette.intensity.value = 0.25f;
+        
     }
 
 }

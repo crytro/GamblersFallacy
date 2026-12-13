@@ -1888,7 +1888,7 @@ MonoBehaviour:
   m_RendererIndex: -1
   m_VolumeLayerMask:
     serializedVersion: 2
-    m_Bits: 1
+    m_Bits: 4294967295
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
   m_RenderPostProcessing: 1
@@ -1972,7 +1972,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 6.1229534, y: 0.64977837, z: -10}
+  m_LocalPosition: {x: 6.142193, y: 0.64977837, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6686,7 +6686,7 @@ Transform:
   m_GameObject: {fileID: 1355577253}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -11.174036, y: 0.6497793, z: -10}
+  m_LocalPosition: {x: -11.175495, y: 0.6497793, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6748,10 +6748,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fe6389d88d43ab41a8015c873c4efa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  cineCam: {fileID: 0}
+  cineCam: {fileID: 1355577255}
   baseOrthoSize: 8
   zoomOutPerCrank: 0.175
   zoomSmoothSpeed: 1
+  globalVolume: {fileID: 1727431100}
 --- !u!1 &1361267226
 GameObject:
   m_ObjectHideFlags: 0
